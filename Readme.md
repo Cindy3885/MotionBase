@@ -259,12 +259,6 @@ It also demonstrates the potential for developing custom digital tools around re
 
 ---
 
-## Project Credits
-
-**Project concept, industry problem identification, product direction and functional requirements:** Cindy Swigelaar.
-
-**Application implementation:** Developed with AI-assisted coding, guided by the original project concept, requirements and feature specifications.
-
 **Project owner:** Cindy Swigelaar.
 
 © 2026 Cindy Swigelaar. All rights reserved.
